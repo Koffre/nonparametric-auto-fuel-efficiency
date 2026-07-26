@@ -1,4 +1,4 @@
-# 🚗 Non-Parametric Analysis of Fuel Efficiency & Engine Power 
+## 🚗 Non-Parametric Analysis of Fuel Efficiency & Engine Power 
 
 An empirical non-parametric statistical study exploring the non-linear relationship between engine horsepower ($X$) 
 and fuel efficiency ($Y$, miles per gallon) across $n = 392$ automobile models from the 
@@ -61,7 +61,9 @@ $$
     ├── fig5_nonparametric_fits.png
     └── fig6_residual_analysis.png
 
-## 📄 Rendering the Report LocallyYou can render the R Markdown report directly to PDF or HTML from
+## 📄 Rendering the Report Locally
+
+You can render the R Markdown report directly to PDF or HTML from
 R or RStudio:Via R Terminal 
 / Script:rmarkdown::render("reports/nonparametric_analysis_report.Rmd")
 Via RStudio:Open reports/nonparametric_analysis_report.Rmd and click the Knit button.
@@ -70,7 +72,9 @@ KernSmooth, mgcv, statsMethodologies: Kernel Density Estimation,
 Nadaraya-Watson Smoothing, Local Polynomial Regression, P-Splines, 
 Leave-One-Out Cross-Validation (LOO-CV), Generalized Cross-Validation (GCV).
 
-## 👥 Author & Academic ContextDeveloped as part of the Density Estimation and Non-Parametric 
+## 👥 Author & Academic Context
+
+Developed as part of the Density Estimation and Non-Parametric 
 Regression course at Hasselt University (UHasselt).
 
 ### Author: 
