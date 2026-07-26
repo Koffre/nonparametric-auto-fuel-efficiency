@@ -1,11 +1,12 @@
-#🚗 Non-Parametric Analysis of Fuel Efficiency & Engine PowerAn empirical non-parametric 
-statistical study exploring the non-linear relationship between engine horsepower ($X$) 
+# 🚗 Non-Parametric Analysis of Fuel Efficiency & Engine Power 
+
+An empirical non-parametric statistical study exploring the non-linear relationship between engine horsepower ($X$) 
 and fuel efficiency ($Y$, miles per gallon) across $n = 392$ automobile models from the 
 Auto dataset (ISLR2).
 
-##🎯 Executive Summary & Objectives
-Parametric models often impose overly 
-restrictive assumptions that risk misspecification bias when analyzing real-world
+## 🎯 Executive Summary & Objectives
+
+Parametric models often impose overly restrictive assumptions that risk misspecification bias when analyzing real-world
 complex systems. This project applies non-parametric regression and density estimation 
 techniques to let the data determine the structural shape of fuel efficiency curves without
 assuming a predetermined functional form.Key QuestionsMarginal Distributions: What structural
